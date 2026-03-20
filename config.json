@@ -1,0 +1,7 @@
+{
+    "deepl_api_key": "",
+    "hotkey_capture": {
+        "keycode": 49,
+        "modifiers": 2048
+    }
+}

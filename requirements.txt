@@ -1,0 +1,7 @@
+pyobjc-core
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz
+pyobjc-framework-Vision
+requests
+py2app
+pyobjc-framework-ApplicationServices
